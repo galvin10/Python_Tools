@@ -1,6 +1,6 @@
 # TCP Port Scanner
 
-**Author:** [Your Name]
+**Author:** Galvin.
 **Date:** 20 June 2026
 **Category:** Python for Pentesters / Network Reconnaissance
 
